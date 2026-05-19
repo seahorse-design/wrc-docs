@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー — Website Release Checker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: #1a1a2e;
+      background: #f8f9fc;
+    }
+
+    header {
+      background: #2563eb;
+      color: #fff;
+      padding: 2.5rem 1rem 2rem;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,0.2);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 2.5rem auto 4rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.04);
+      padding: 2rem 2.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #2563eb;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #eff6ff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.6rem;
+      height: 1.6rem;
+      background: #2563eb;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 0.75rem; color: #374151; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 1.5rem;
+      margin-bottom: 0.75rem;
+      color: #374151;
+    }
+
+    li { margin-bottom: 0.35rem; }
+    li:last-child { margin-bottom: 0; }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.6rem;
+      border-radius: 4px;
+      margin-right: 0.25rem;
+      vertical-align: middle;
+    }
+
+    .tag-store  { background: #eff6ff; color: #1d4ed8; }
+    .tag-api    { background: #f0fdf4; color: #15803d; }
+    .tag-no     { background: #fef2f2; color: #b91c1c; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+    }
+
+    th {
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 600;
+      text-align: left;
+      padding: 0.6rem 0.85rem;
+    }
+
+    td {
+      padding: 0.6rem 0.85rem;
+      border-bottom: 1px solid #f1f5f9;
+      color: #374151;
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .highlight {
+      background: #eff6ff;
+      border-left: 3px solid #2563eb;
+      border-radius: 0 6px 6px 0;
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.92rem;
+      color: #1e40af;
+    }
+
+    .updated {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #9ca3af;
+      margin-top: 2rem;
+    }
+
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .card { padding: 1.25rem 1rem; }
+      table { font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Privacy Policy</div>
+  <h1>プライバシーポリシー</h1>
+  <p>Website Release Checker</p>
+</header>
+
+<main>
+
+  <!-- はじめに -->
+  <div class="card">
+    <div class="highlight">
+      Website Release Checker（以下「本拡張機能」）は、ユーザーの個人情報を収集・販売・共有することを一切行いません。
+      本ポリシーでは、本拡張機能が扱うデータの範囲と目的を説明します。
+    </div>
+    <p>
+      本拡張機能は、Webサイトのリリース前品質チェック（SEO・OGP・GTM・技術要件など）を目的とした
+      Google Chrome 用ブラウザ拡張機能です。
+    </p>
+  </div>
+
+  <!-- 1. 収集・処理するデータ -->
+  <div class="card">
+    <h2><span class="num">1</span>収集・処理するデータ</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>データの種類</th>
+          <th>処理の場所</th>
+          <th>目的</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>アクティブタブのURL</td>
+          <td><span class="tag tag-store">端末内</span></td>
+          <td>チェック対象ページの特定</td>
+        </tr>
+        <tr>
+          <td>ページのHTMLソース（DOMコンテンツ）</td>
+          <td><span class="tag tag-store">端末内</span></td>
+          <td>SEO・OGP・構造化データ・アクセシビリティの解析</td>
+        </tr>
+        <tr>
+          <td>リンクURL一覧（同一オリジン、最大20件）</td>
+          <td><span class="tag tag-store">端末内</span></td>
+          <td>リンク切れ確認（HEADリクエスト送信）</td>
+        </tr>
+        <tr>
+          <td>ライセンスキー・アクティベーションID</td>
+          <td><span class="tag tag-store">chrome.storage.sync</span></td>
+          <td>PROプラン認証情報の保存・検証</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      チェック処理はブラウザ内（content script・service worker）で完結し、
+      HTMLソースや閲覧履歴を外部サーバーへ送信することはありません。
+    </p>
+  </div>
+
+  <!-- 2. 外部へのネットワーク通信 -->
+  <div class="card">
+    <h2><span class="num">2</span>外部へのネットワーク通信</h2>
+    <p>本拡張機能が行う外部リクエストは、以下の目的に限定されています。</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>通信先</th>
+          <th>目的</th>
+          <th>送信データ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>チェック対象サイト<br>（robots.txt / sitemap.xml / OGP画像 / リンクURL）</td>
+          <td>ページ品質チェック</td>
+          <td>対象URLへのHTTPリクエスト（個人情報含まず）</td>
+        </tr>
+        <tr>
+          <td>api.polar.sh</td>
+          <td>ライセンスキーのアクティベート・検証</td>
+          <td>ライセンスキー、アクティベーションID</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      ローカルネットワーク（プライベートIPアドレス・localhost）へのリクエストは
+      SSRF対策のため常にブロックされます。
+    </p>
+  </div>
+
+  <!-- 3. chrome.storage の利用 -->
+  <div class="card">
+    <h2><span class="num">3</span>chrome.storage の利用</h2>
+    <p>
+      本拡張機能は <code>chrome.storage.sync</code> を使用し、
+      以下のデータのみを保存します。
+    </p>
+    <ul>
+      <li>ライセンスステータス（<code>free</code> / <code>premium</code> / <code>invalid</code>）</li>
+      <li>ライセンスキー（PRO版のみ）</li>
+      <li>アクティベーションID（PRO版のみ）</li>
+      <li>最終検証日時（PRO版のみ）</li>
+    </ul>
+    <p>
+      これらのデータはChromeアカウントに紐づいた端末間で同期されますが、
+      当方のサーバーには送信されません。
+      設定画面から「ライセンスを削除」を選択することで、いつでも削除できます。
+    </p>
+  </div>
+
+  <!-- 4. 収集しないデータ -->
+  <div class="card">
+    <h2><span class="num">4</span>収集しないデータ</h2>
+    <p>本拡張機能は以下のデータを収集・記録・送信しません。</p>
+    <ul>
+      <li><span class="tag tag-no">収集しない</span> 氏名・メールアドレスなどの個人識別情報</li>
+      <li><span class="tag tag-no">収集しない</span> 閲覧履歴・ブックマーク</li>
+      <li><span class="tag tag-no">収集しない</span> フォームへの入力内容・パスワード</li>
+      <li><span class="tag tag-no">収集しない</span> クレジットカード情報・決済情報</li>
+      <li><span class="tag tag-no">収集しない</span> IPアドレス・位置情報</li>
+      <li><span class="tag tag-no">収集しない</span> デバイス識別子・ハードウェア情報</li>
+      <li><span class="tag tag-no">収集しない</span> アクセス解析・行動トラッキング</li>
+    </ul>
+  </div>
+
+  <!-- 5. 第三者サービス -->
+  <div class="card">
+    <h2><span class="num">5</span>第三者サービス</h2>
+    <p>
+      PROプランのライセンス管理には <strong>Polar</strong>（<a href="https://polar.sh" target="_blank" rel="noopener">polar.sh</a>）を使用しています。
+      ライセンスキーの購入・管理に関するデータ処理は Polar のプライバシーポリシーに従います。
+      本拡張機能が Polar へ送信するのはライセンスキーとアクティベーションIDのみです。
+    </p>
+  </div>
+
+  <!-- 6. データの保持と削除 -->
+  <div class="card">
+    <h2><span class="num">6</span>データの保持と削除</h2>
+    <ul>
+      <li>
+        <strong>ライセンス情報</strong>：
+        設定画面の「ライセンスを削除」で即時削除されます。
+        拡張機能をアンインストールすると <code>chrome.storage</code> のデータもすべて削除されます。
+      </li>
+      <li>
+        <strong>チェック結果</strong>：
+        ポップアップのメモリ上にのみ保持され、ポップアップを閉じると消去されます。永続的な保存は行いません。
+      </li>
+    </ul>
+  </div>
+
+  <!-- 7. お問い合わせ -->
+  <div class="card">
+    <h2><span class="num">7</span>お問い合わせ</h2>
+    <p>
+      本ポリシーに関するご質問は、Chrome ウェブストアのサポートページよりお問い合わせください。
+    </p>
+  </div>
+
+  <!-- 8. ポリシーの変更 -->
+  <div class="card">
+    <h2><span class="num">8</span>ポリシーの変更</h2>
+    <p>
+      本ポリシーを変更する場合は、このページを更新します。
+      重要な変更がある場合は、拡張機能のアップデートノートでもお知らせします。
+    </p>
+  </div>
+
+  <p class="updated">最終更新日：2026年5月18日</p>
+
+</main>
+
+</body>
+</html>
